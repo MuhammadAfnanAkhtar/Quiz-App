@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="confetty.png" alt="Quiz App" width="80" />
+<img width="6000" height="2067" alt="Quiz" src="https://github.com/user-attachments/assets/671f1f8e-826d-4e1d-935b-c520b1a12924" />
+
 
 # ⚡ Quiz App
 
